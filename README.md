@@ -3,6 +3,13 @@
 This repository contains bounded reference applications for Agent Identity, permission enforcement, continuous assurance, scoped evaluator evidence, Trust Passport rendering, and external registry verification.
 
 - Run `python demo.py` to see an enterprise agent move from ACTIVE to SUSPENDED when an unverified MCP endpoint is introduced.
+
+Install the registry verifier and test dependencies with the Python interpreter you will use to run them.
+
+```sh
+python -m pip install -r requirements.txt
+```
+
 - Run `python verify_registry.py --help` to verify an exact certificate against a locally pinned issuer JWK and render a human-readable Trust Passport only when the record is ACTIVE.
 - Run `python -m unittest discover -s tests -v` for transition and cryptographic verification tests.
 
